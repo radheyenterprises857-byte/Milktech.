@@ -1,0 +1,332 @@
+/* ================= GLOBAL SETTINGS ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fbff;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* ================= HEADER & NAVIGATION (ALWAYS INLINE) ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #0A8F3D;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logoimg {
+    width: 40px;
+    margin-right: 8px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    color: #0A8F3D;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    background: url("images/milk.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 700px;
+    line-height: 1.8;
+    margin: 0 auto 30px auto;
+}
+
+.btn {
+    background: white;
+    color: #0A8F3D;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #FFD54F;
+    color: #000;
+}
+
+/* ================= SERVICES ================= */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 70px 8%;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+.card h3 { margin-bottom: 15px; color: #0A8F3D; }
+
+/* ================= ABOUT SECTION ================= */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 80px 8%;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.about-content { flex: 1; min-width: 300px; }
+.about-content h2 { font-size: 42px; color: #0A8F3D; margin-bottom: 20px; }
+.about-content p { font-size: 18px; line-height: 1.8; margin-bottom: 20px; }
+
+/* ================= WHY, PROMISE & GUARANTEE ================= */
+.why, .promise, .guarantee {
+    padding: 80px 8%;
+    background: #eefbf3;
+    text-align: center;
+}
+
+.promise { background: #ffffff; }
+
+.why h2, .promise h2, .guarantee h2 {
+    font-size: 42px;
+    color: #0A8F3D;
+    margin-bottom: 50px;
+}
+
+.why-grid, .promise-grid, .guarantee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.why-card, .promise-card, .guarantee-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: .3s;
+    font-size: 20px;
+}
+
+.promise-card { background: #f8fbff; }
+.why-card:hover, .promise-card:hover, .guarantee-card:hover { transform: translateY(-10px); }
+.why-card h3, .promise-card h3, .guarantee-card h3 { margin: 10px 0; color: #333; }
+
+/* ================= SERVING AREAS ================= */
+.areas { padding: 80px 8%; text-align: center; }
+.areas h2 { font-size: 42px; color: #0A8F3D; margin-bottom: 50px; }
+.area-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.area { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,.08); font-size: 18px; font-weight: bold; transition: .3s; }
+.area span { display: block; margin-top: 10px; font-size: 15px; color: #777; }
+.active { background: #0A8F3D; color: white; }
+.active span { color: #FFD54F; font-weight: bold; }
+
+/* ================= NUMBERS & STATS ================= */
+.numbers { padding: 80px 8%; background: #0A8F3D; color: white; text-align: center; }
+.numbers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 25px; margin-top: 40px; }
+.number-box h1 { font-size: 60px; margin-bottom: 10px; }
+.number-box p { font-size: 20px; }
+
+/* ================= PRODUCTS & SUBSCRIPTION ================= */
+.products { padding: 80px 8%; background: #f8fdf8; text-align: center; }
+.products h2, .subscription h2 { font-size: 40px; color: #0A8F3D; margin-bottom: 50px; }
+.product-grid, .plan-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px; }
+
+.product-card { background: white; border-radius: 20px; padding: 25px; box-shadow: 0 10px 25px rgba(0,0,0,.1); transition: .3s; }
+.product-card:hover { transform: translateY(-10px); }
+.product-card img { width: 100%; height: 250px; object-fit: cover; border-radius: 15px; margin-bottom: 20px; }
+.product-card h3 { font-size: 28px; color: #0A8F3D; }
+.product-card p { margin: 15px 0; }
+.product-card h4 { font-size: 26px; color: #0A6DD9; margin-bottom: 20px; }
+
+/* SUBSCRIPTION PLANS */
+.subscription { padding: 80px 8%; background: #eefbf3; text-align: center; }
+.plan { background: #fff; padding: 35px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.1); position: relative; transition: .3s; }
+.plan:hover { transform: translateY(-10px); }
+.popular { border: 3px solid #0A8F3D; }
+.badge { position: absolute; top: -15px; right: 20px; background: #0A8F3D; color: #fff; padding: 8px 18px; border-radius: 20px; font-size: 14px; font-weight: bold; }
+.plan h3 { font-size: 28px; color: #0A8F3D; }
+.plan h1 { font-size: 50px; margin: 20px 0; color: #0A6DD9; }
+.plan ul { list-style: none; padding: 0; margin: 25px 0; text-align: left; }
+.plan li { padding: 10px 0; font-size: 18px; }
+
+/* ================= PROCESS ================= */
+.process { padding: 80px 8%; background: #ffffff; text-align: center; }
+.process h2 { font-size: 40px; color: #0A8F3D; margin-bottom: 50px; }
+.process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.step { background: #f8f8f8; padding: 30px; border-radius: 20px; box-shadow: 0 8px 20px rgba(0,0,0,.08); transition: .3s; }
+.step:hover { transform: translateY(-8px); }
+.number { width: 60px; height: 60px; background: #0A8F3D; color: #fff; font-size: 28px; font-weight: bold; line-height: 60px; margin: auto; border-radius: 50%; margin-bottom: 20px; }
+.step h3 { color: #0A8F3D; margin-bottom: 15px; }
+
+/* ================= REVIEWS & FAQ ================= */
+.reviews, .faq { padding: 80px 8%; background: #eefbf3; }
+.reviews h2, .faq h2 { text-align: center; font-size: 40px; color: #0A8F3D; margin-bottom: 40px; }
+.review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.review-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 8px 20px rgba(0,0,0,.08); transition: .3s; }
+.review-card:hover { transform: translateY(-8px); }
+.review-card p { margin: 20px 0; line-height: 1.7; }
+
+.faq { background: white; }
+details { background: #f8f8f8; padding: 20px; margin: 20px 0; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,.05); cursor: pointer; }
+summary { font-size: 20px; font-weight: bold; outline: none; }
+details p { margin-top: 15px; color: #555; }
+
+/* ================= ORDER FORM ================= */
+.order { padding: 80px 8%; background: #eefbf3; }
+.order h2 { text-align: center; font-size: 42px; color: #0A8F3D; margin-bottom: 40px; }
+.order form { max-width: 700px; margin: auto; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,.1); }
+.order label { display: block; margin-top: 20px; margin-bottom: 8px; font-weight: bold; font-size: 16px; }
+.order input, .order textarea, .order select { width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 10px; font-size: 16px; outline: none; }
+.order input:focus, .order textarea:focus, .order select:focus { border-color: #0A8F3D; }
+.order textarea { height: 120px; resize: vertical; }
+.order button { margin-top: 30px; width: 100%; font-size: 18px; }
+
+.delivery-options { display: flex; gap: 20px; margin-top: 10px; }
+.delivery-options label { font-weight: normal; display: flex; align-items: center; cursor: pointer; margin-top: 0; }
+.delivery-options input { width: auto; margin-right: 10px; transform: scale(1.2); }
+
+/* ================= CONTACT FORM ================= */
+.contact { padding: 80px 8%; background: #f8fbff; text-align: center; }
+.contact h2 { font-size: 42px; color: #0A8F3D; margin-bottom: 40px; }
+.contact form { max-width: 600px; margin: auto; background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,.1); text-align: left; }
+.contact label { display: block; margin-top: 20px; margin-bottom: 8px; font-weight: bold; font-size: 16px; }
+.contact input, .contact textarea { width: 100%; padding: 15px; border-radius: 10px; border: 1px solid #ddd; font-size: 16px; outline: none; }
+.contact input:focus, .contact textarea:focus { border-color: #0A8F3D; }
+.contact textarea { height: 120px; resize: vertical; }
+.contact button { margin-top: 30px; width: 100%; font-size: 18px; }
+
+/* ================= APP & STATS ================= */
+.app { padding: 80px 8%; text-align: center; background: #0A8F3D; color: white; }
+.app h2 { font-size: 40px; margin-bottom: 20px; }
+.app p { font-size: 20px; margin-bottom: 40px; }
+.app-buttons { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; padding: 70px 8%; background: #f5f5f5; text-align: center; }
+.stat { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,.1); }
+.stat h1 { font-size: 45px; color: #0A8F3D; margin-bottom: 10px; }
+
+/* ================= FOOTER & SOCIAL ================= */
+footer { background: #0A8F3D; color: white; text-align: center; padding: 40px 20px; }
+.social { margin-bottom: 20px; }
+.social a { font-size: 35px; text-decoration: none; margin: 0 10px; transition: .3s; display: inline-block; }
+.social a:hover { transform: scale(1.2); }
+footer h2 { margin-bottom: 15px; }
+footer p { margin: 10px 0; font-size: 16px; }
+
+/* ================= WHATSAPP ICON ================= */
+.whatsapp { position: fixed; right: 20px; bottom: 20px; background: #25D366; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; color: #fff; font-size: 30px; text-decoration: none; box-shadow: 0 5px 15px rgba(0,0,0,.3); z-index: 1000; transition: .3s; }
+.whatsapp:hover { transform: scale(1.1); }
+
+/* ================= MOBILE RESPONSIVE (MEDIA QUERIES) ================= */
+@media(max-width: 991px) {
+    header { padding: 8px 3%; }
+    .logo h2 { font-size: 20px; }
+    .logoimg { width: 35px; }
+    nav ul { justify-content: center; }
+    nav ul li { margin-left: 8px; margin-right: 8px; }
+    nav ul li a { font-size: 12px; }
+}
+
+@media(max-width: 768px) {
+    .hero h2 { font-size: 34px; }
+    .hero p { font-size: 18px; }
+    .about { flex-direction: column; text-align: center; }
+    .delivery-options { flex-direction: column; gap: 10px; }
+    .app-buttons { flex-direction: column; align-items: center; }
+}
+
+@media(max-width: 480px) {
+    header { flex-wrap: wrap; justify-content: center; }
+    .logo { margin-bottom: 5px; }
+    nav ul li { margin: 2px 5px; }
+}
